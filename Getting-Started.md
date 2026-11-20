@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Requirements
 
 - R (current version)
