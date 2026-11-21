@@ -8,26 +8,26 @@ erklärt alle Funktionen Schritt für Schritt mit Screenshots.
 
 ## Für den Einstieg
 
-1. **[Installation](Installation.md):** einmalig, eine Zeile in R
-2. **[Erste Schritte](Erste-Schritte.md):** Projekt anlegen, App starten, erstes Interview kodieren
-3. **[Die Oberfläche](Die-Oberflaeche.md):** was wo ist, Layout anpassen, Dark Mode
+1. **[Installation](https://github.com/thedivingshellyfish/jellyqda/wiki/Installation):** einmalig, eine Zeile in R
+2. **[Erste Schritte](https://github.com/thedivingshellyfish/jellyqda/wiki/Erste-Schritte):** Projekt anlegen, App starten, erstes Interview kodieren
+3. **[Die Oberfläche](https://github.com/thedivingshellyfish/jellyqda/wiki/Die-Oberfl%C3%A4che):** was wo ist, Layout anpassen, Dark Mode
 
 ## Arbeiten mit jellyqda
 
 | Thema | Worum es geht |
 |---|---|
-| [Dokumente importieren](Dokumente-importieren.md) | Transkripte laden (txt, md, docx, pdf), Variablen wie Alter oder Rolle |
-| [Kodieren](Kodieren.md) | Codesystem aufbauen, Text markieren, Codes vergeben, Überlappungen |
-| [Segmente](Segmente.md) | Absätze oder Sprecherwechsel, Segmente teilen und zusammenführen |
-| [Memos](Memos.md) | Textstellen-, Dokument-, Code- und Projekt-Memos, Kommentare |
-| [Auswerten & Export](Auswerten-und-Export.md) | Codings je Code, Suche, Code-Matrix, Summary Grid, Export, HTML-Bericht |
-| [Rückgängig & Datensicherheit](Rueckgaengig-und-Datensicherheit.md) | Strg+Z/Strg+Y, Protokoll, Backups, Datenschutz |
+| [Dokumente importieren](https://github.com/thedivingshellyfish/jellyqda/wiki/Dokumente-importieren) | Transkripte laden (txt, md, docx, pdf), Variablen wie Alter oder Rolle |
+| [Kodieren](https://github.com/thedivingshellyfish/jellyqda/wiki/Kodieren) | Codesystem aufbauen, Text markieren, Codes vergeben, Überlappungen |
+| [Segmente](https://github.com/thedivingshellyfish/jellyqda/wiki/Segmente) | Absätze oder Sprecherwechsel, Segmente teilen und zusammenführen |
+| [Memos](https://github.com/thedivingshellyfish/jellyqda/wiki/Memos) | Textstellen-, Dokument-, Code- und Projekt-Memos, Kommentare |
+| [Auswerten & Export](https://github.com/thedivingshellyfish/jellyqda/wiki/Auswerten-&-Export) | Codings je Code, Suche, Code-Matrix, Summary Grid, Export, HTML-Bericht |
+| [Rückgängig & Datensicherheit](https://github.com/thedivingshellyfish/jellyqda/wiki/R%C3%BCckg%C3%A4ngig-&-Datensicherheit) | Strg+Z/Strg+Y, Protokoll, Backups, Datenschutz |
 
 ## Nachschlagen
 
 - [Tastenkürzel](https://github.com/thedivingshellyfish/jellyqda/wiki/Tastenk%C3%BCrzel)
 - [R-Funktionen](https://github.com/thedivingshellyfish/jellyqda/wiki/R%E2%80%90Funktionen): alles auch per Skript
-- [Hilfe bei Problemen]()
+- [Hilfe bei Problemen](https://github.com/thedivingshellyfish/jellyqda/wiki/Hilfe-bei-Problemen)
 
 ## Die Idee in drei Sätzen
 
