@@ -25,7 +25,7 @@ erklärt alle Funktionen Schritt für Schritt mit Screenshots.
 
 ## Nachschlagen
 
-- [Tastenkürzel](Tastenkuerzel.md)
+- [Tastenkürzel](https://github.com/thedivingshellyfish/jellyqda/wiki/Tastenk%C3%BCrzel)
 - [R-Funktionen](R-Funktionen.md): alles auch per Skript
 - [Hilfe bei Problemen](Hilfe-bei-Problemen.md)
 
