@@ -4,7 +4,7 @@
 von Interviews** in R und RStudio: komplett offline, ohne Cloud. Dieses Wiki
 erklärt alle Funktionen Schritt für Schritt mit Screenshots.
 
-<img src="[..](https://github.com/thedivingshellyfish/jellyqda/tree/main/docs/screenshots/01-uebersicht.png" alt="Überblick über die App" width="1440">
+<img src="[..](https://github.com/thedivingshellyfish/jellyqda/tree/main/docs/screenshots/01-uebersicht.png" alt="Überblick über die App" width="1440")>
 
 ## Für den Einstieg
 
