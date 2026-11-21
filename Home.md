@@ -1,25 +1,37 @@
-## Welcome to the jellyqda wiki 🪼
+# jellyqda Wiki
 
-jellyqda is a small R package for qualitative coding (QDA) of interview transcripts and field notes. It is RStudio-native, runs 100 % offline, and was built for a master's thesis: no cloud, no uploads, no telemetry.
+**jellyqda** ist ein kleines, kostenloses Werkzeug für die **qualitative Analyse
+von Interviews** in R und RStudio: komplett offline, ohne Cloud. Dieses Wiki
+erklärt alle Funktionen Schritt für Schritt mit Screenshots.
 
-All project data lives in one SQLite file per project (*.jellyqda). Imported text is frozen at import time, so character offsets in codings never drift. Every action is recorded in an audit trail (events table) that can be exported for the methods section.
+<img src="[..](https://github.com/thedivingshellyfish/jellyqda/tree/main/docs/screenshots)/screenshots/01-uebersicht.png" alt="Überblick über die App" width="1440">
 
-## Why jellyqda?
-* 100 % offline, local-only storage (DSGVO-friendly: no cloud, no uploads)
-* Import .txt, .md, .docx, .pdf (encoding detection, UTF-8)
-* Scriptable console API: everything returns tibbles, Viewer output via qda_view()
-* An interactive, browser-based coding app: qda_app()
-* Timestamped zip backups with rotation, outside the project folder
-* Audit trail with undo: qda_export("audit") and qda_undo()
-* Free forever (MIT license)
+## Für den Einstieg
 
-## Wiki pages
-* [[Getting Started]] - install jellyqda and run your first coding session
-* [[Features]] - the console API, the interactive app, exports, and customization
-* [[FAQ]] - data safety, backups, citations, and more
+1. **[Installation](Installation.md):** einmalig, eine Zeile in R
+2. **[Erste Schritte](Erste-Schritte.md):** Projekt anlegen, App starten, erstes Interview kodieren
+3. **[Die Oberfläche](Die-Oberflaeche.md):** was wo ist, Layout anpassen, Dark Mode
 
-## More documentation
-* README - full project overview
-* After installation: vignette("jellyqda")
-* citation("jellyqda") - how to cite jellyqda in academic work
-* Contributing guide
+## Arbeiten mit jellyqda
+
+| Thema | Worum es geht |
+|---|---|
+| [Dokumente importieren](Dokumente-importieren.md) | Transkripte laden (txt, md, docx, pdf), Variablen wie Alter oder Rolle |
+| [Kodieren](Kodieren.md) | Codesystem aufbauen, Text markieren, Codes vergeben, Überlappungen |
+| [Segmente](Segmente.md) | Absätze oder Sprecherwechsel, Segmente teilen und zusammenführen |
+| [Memos](Memos.md) | Textstellen-, Dokument-, Code- und Projekt-Memos, Kommentare |
+| [Auswerten & Export](Auswerten-und-Export.md) | Codings je Code, Suche, Code-Matrix, Summary Grid, Export, HTML-Bericht |
+| [Rückgängig & Datensicherheit](Rueckgaengig-und-Datensicherheit.md) | Strg+Z/Strg+Y, Protokoll, Backups, Datenschutz |
+
+## Nachschlagen
+
+- [Tastenkürzel](Tastenkuerzel.md)
+- [R-Funktionen](R-Funktionen.md): alles auch per Skript
+- [Hilfe bei Problemen](Hilfe-bei-Problemen.md)
+
+## Die Idee in drei Sätzen
+
+Ein Projekt ist **eine einzige Datei** (`meine-arbeit.jellyqda`) auf deinem
+Rechner. Beim Import wird der Text **eingefroren**; alle Codings und Memos
+merken sich die genaue Zeichenposition und verrutschen nie. Jede Aktion wird
+mit Zeitstempel protokolliert und kann rückgängig gemacht werden.
