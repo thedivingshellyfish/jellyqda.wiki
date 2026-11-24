@@ -6,7 +6,7 @@
 interviews** in R and RStudio: completely offline, no cloud. This wiki
 explains every function step by step with screenshots.
 
-<img src="../screenshots/01-uebersicht.png" alt="Overview of the app" width="1440">
+<img src="https://github.com/thedivingshellyfish/jellyqda/blob/main/docs/screenshots/01-uebersicht.png?raw=true01-uebersicht.png" alt="Overview of the app" width="1440">
 
 ## Getting started
 
