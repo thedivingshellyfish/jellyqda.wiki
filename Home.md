@@ -1,37 +1,40 @@
-# jellyqda Wiki
+> 🌐 **English** · [Deutsch](de/Home.md)
 
-**jellyqda** ist ein kleines, kostenloses Werkzeug für die **qualitative Analyse
-von Interviews** in R und RStudio: komplett offline, ohne Cloud. Dieses Wiki
-erklärt alle Funktionen Schritt für Schritt mit Screenshots.
+# jellyqda wiki
 
-![Übersicht zu der App](https://github.com/thedivingshellyfish/jellyqda/blob/main/docs/screenshots/01-uebersicht.png)
+**jellyqda** is a small, free tool for the **qualitative analysis of
+interviews** in R and RStudio: completely offline, no cloud. This wiki
+explains every function step by step with screenshots.
 
-## Für den Einstieg
+<img src="../screenshots/01-uebersicht.png" alt="Overview of the app" width="1440">
 
-1. **[Installation](https://github.com/thedivingshellyfish/jellyqda/wiki/Installation):** einmalig, eine Zeile in R
-2. **[Erste Schritte](https://github.com/thedivingshellyfish/jellyqda/wiki/Erste-Schritte):** Projekt anlegen, App starten, erstes Interview kodieren
-3. **[Die Oberfläche](https://github.com/thedivingshellyfish/jellyqda/wiki/Die-Oberfl%C3%A4che):** was wo ist, Layout anpassen, Dark Mode
+## Getting started
 
-## Arbeiten mit jellyqda
+1. **[Installation](Installation.md):** once, one line in R
+2. **[First steps](First-steps.md):** create a project, start the app, code the first interview
+3. **[The user interface](User-interface.md):** what is where, adjusting the layout, dark mode, language
 
-| Thema | Worum es geht |
+## Working with jellyqda
+
+| Topic | What it is about |
 |---|---|
-| [Dokumente importieren](https://github.com/thedivingshellyfish/jellyqda/wiki/Dokumente-importieren) | Transkripte laden (txt, md, docx, pdf), Variablen wie Alter oder Rolle |
-| [Kodieren](https://github.com/thedivingshellyfish/jellyqda/wiki/Kodieren) | Codesystem aufbauen, Text markieren, Codes vergeben, Überlappungen |
-| [Segmente](https://github.com/thedivingshellyfish/jellyqda/wiki/Segmente) | Absätze oder Sprecherwechsel, Segmente teilen und zusammenführen |
-| [Memos](https://github.com/thedivingshellyfish/jellyqda/wiki/Memos) | Textstellen-, Dokument-, Code- und Projekt-Memos, Kommentare |
-| [Auswerten & Export](https://github.com/thedivingshellyfish/jellyqda/wiki/Auswerten-&-Export) | Codings je Code, Suche, Code-Matrix, Summary Grid, Export, HTML-Bericht |
-| [Rückgängig & Datensicherheit](https://github.com/thedivingshellyfish/jellyqda/wiki/R%C3%BCckg%C3%A4ngig-&-Datensicherheit) | Strg+Z/Strg+Y, Protokoll, Backups, Datenschutz |
+| [Importing documents](Importing-documents.md) | load transcripts (txt, md, docx, pdf), variables such as age or role |
+| [Coding](Coding.md) | build the code system with codes and subcodes, mark text, assign codes, overlaps |
+| [Segments](Segments.md) | paragraphs or speaker turns, splitting and merging segments |
+| [Memos](Memos.md) | passage, document, code and project memos, comments |
+| [Analysis](Analysis.md) | coding guideline, in vivo, merging codes, coding search hits, case comparison, word frequencies, keyword in context, Mayring |
+| [Evaluation & export](Evaluation-and-export.md) | codings per code, search, code matrix, summary grid, export, A4 report |
+| [Undo & data safety](Undo-and-data-safety.md) | Ctrl+Z/Ctrl+Y, audit trail, backups, privacy |
 
-## Nachschlagen
+## Reference
 
-- [Tastenkürzel](https://github.com/thedivingshellyfish/jellyqda/wiki/Tastenk%C3%BCrzel)
-- [R-Funktionen](https://github.com/thedivingshellyfish/jellyqda/wiki/R%E2%80%90Funktionen): alles auch per Skript
-- [Hilfe bei Problemen](https://github.com/thedivingshellyfish/jellyqda/wiki/Hilfe-bei-Problemen)
+- [Keyboard shortcuts](Keyboard-shortcuts.md)
+- [R functions](R-functions.md): everything works as a script, too
+- [Troubleshooting](Troubleshooting.md)
 
-## Die Idee in drei Sätzen
+## The idea in three sentences
 
-Ein Projekt ist **eine einzige Datei** (`meine-arbeit.jellyqda`) auf deinem
-Rechner. Beim Import wird der Text **eingefroren**; alle Codings und Memos
-merken sich die genaue Zeichenposition und verrutschen nie. Jede Aktion wird
-mit Zeitstempel protokolliert und kann rückgängig gemacht werden.
+A project is **one single file** (`my-thesis.jellyqda`) on your computer. On
+import the text is **frozen**; all codings and memos remember the exact
+character position and never drift. Every action is logged with a time stamp
+and can be undone.
