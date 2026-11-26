@@ -1,6 +1,6 @@
 > 🌐 **English** · [Deutsch](de/Home.md)
 
-# jellyqda wiki
+# jellyqda wiki OLD
 
 **jellyqda** is a small, free tool for the **qualitative analysis of
 interviews** in R and RStudio: completely offline, no cloud. This wiki
